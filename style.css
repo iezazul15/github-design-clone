@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: #0d1118;
+  color: #f0f6fc;
+}
+
+.nav-bar {
+  width: 100%;
+  height: 110px;
+  background-color: #02040a;
+  border-bottom: 1px solid #3d444d;
+}
+
+.header {
+  height: 100%;
+}
+
+.upper {
+  padding: 15px 30px 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-svg {
+  background-color: #02040a;
+  fill: #f0f6fc;
+  width: 30px;
+  height: 30px;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.left-side > span {
+  color: #f0f6fc;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tmp {
+  padding: 6px 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.request-icon {
+  font-size: 15px;
+  color: #b6b6b6;
+}
+
+.notification-icon {
+  font-size: 15px;
+  color: #b6b6b6;
+}
+
+.right-side > img {
+  width: 35px;
+  height: 35px;
+}
+
+.prf-image {
+  border-radius: 50%;
+}
+
+.lower {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 5px 0 20px 25px;
+  height: 30px;
+}
+
+.lower > a {
+  text-decoration: none;
+  border: 1px solid #3d444d;
+  border-radius: 6px;
+  color: #f0f6fc;
+  padding: 4px 10px;
+  font-size: 14px;
+  transition: 0.2s all ease-in-out;
+}
+
+.lower > a:hover {
+  background-color: #f0f6fc;
+  color: #3d444d;
+}
+
+.overview {
+  width: 75%;
+  margin: 0 auto;
+  padding: 20px 0;
+  position: relative;
+}
+
+.container {
+  position: absolute;
+  top: 400px;
+  width: 80%;
+  padding: 0 30px;
+  display: flex;
+}
+
+.profile {
+  width: 30%;
+}
+
+.background-img {
+  width: 100%;
+  display: block;
+}
+
+.background-img > img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+}
+
+.profile-info {
+  padding: 0 20px;
+}
+
+.profile-info button {
+  cursor: pointer;
+  transition: 0.2s all ease-in-out;
+}
+.profile-info button:hover {
+  background: #141a24;
+}
+
+.profile-pic > img {
+  width: 250px;
+  height: 250px;
+  border: 2px solid #3d444d;
+  border-radius: 50%;
+}
+
+.name-others {
+  margin-top: 15px;
+}
+
+.name-others > h1 {
+  color: #f0f6fc;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.nickname {
+  margin-top: 10px;
+  color: #9198a1;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.bio {
+  margin-top: 15px;
+  color: #f0f6fc;
+  line-height: 1.6;
+}
+
+.name-others > button {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  width: 98%;
+  height: 30px;
+  padding: 5px 0;
+  font-size: 14px;
+  background-color: #212830;
+  color: #f0f6fc;
+  border: 1px solid #3d444d;
+  border-radius: 3px;
+}
+
+.link > .linkedin,
+.mail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 2;
+}
+
+.link > .mail > a,
+.linkedin > a {
+  text-decoration: none;
+  color: #f0f6fc;
+}
+
+.education {
+  border: 1px solid;
+  margin-top: 400px;
+  height: 50%;
+  margin-left: 200px;
+}
+
+.edu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edu > h1 {
+  color: #f0f6fc;
+  line-height: 2;
+}
